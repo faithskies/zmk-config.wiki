@@ -10,3 +10,7 @@ It is pre-flashed with ZMK firmware with a basic keymap. To change the keymap, y
 
 Next make this edit: 
 https://docs.beekeeb.com/other-guides/how-to-install-display-battery-and-test-the-wireless-corne-keyboard#troubleshooting-1-my-nice-view-doesnt-display-any-graphics-after-flashing-a-custom-firmware
+
+
+Codes: https://zmk.dev/docs/codes
+Layers? https://zmk.dev/docs/behaviors/layers
