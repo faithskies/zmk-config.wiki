@@ -13,4 +13,6 @@ https://docs.beekeeb.com/other-guides/how-to-install-display-battery-and-test-th
 
 
 Codes: https://zmk.dev/docs/codes
+
 Layers? https://zmk.dev/docs/behaviors/layers
+Bluetooth? https://zmk.dev/docs/behaviors/bluetooth
